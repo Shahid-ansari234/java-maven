@@ -9,7 +9,7 @@ pipeline {
                         stage ('verify environment') {
                                 steps {
                                         sh 'java -version'
-                                        sh 'git -version'
+                                        sh 'git --version'
                                         sh 'mvn -version'
                                         }
                                 }
