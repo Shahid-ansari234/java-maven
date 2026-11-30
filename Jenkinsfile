@@ -30,7 +30,7 @@ pipeline {
                                 }
                 }
                 post {
-                        succes {
+                        success {
                                 echo 'CI pipeline completed succesfully'
                                 }
                         failure {
