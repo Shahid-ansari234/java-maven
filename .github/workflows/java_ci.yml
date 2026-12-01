@@ -1,3 +1,4 @@
+name: Java Maven CI Pipeline
 Trigger the workflow
 on:
   push:
