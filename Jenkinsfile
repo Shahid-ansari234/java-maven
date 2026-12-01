@@ -1,11 +1,12 @@
 pipeline {
         agent any
-                stages {
-                        stage ('checkout') {
-                                steps {
-                                        echo 'source code, checkout complete'
+        stages {
+        	stage ('checkout') {
+               		steps {
+                        	echo 'source code, checkout complete'
                                         }
                                 }
+
                         stage ('verify environment') {
                                 steps {
                                         sh 'java -version'
@@ -41,3 +42,4 @@ pipeline {
                                 }
                 }
         }
+
